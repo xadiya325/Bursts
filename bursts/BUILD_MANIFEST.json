@@ -1,0 +1,38 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "SKILL.md": "f5ccbdde17b9ef17a41dbfc42985ff010c2db95c45c74a84e9ce3614c30de297",
+    "references/capabilities/burst-vs-black-swan.md": "49abaf8efaabf548601a21d5fe3589d93b19421be63156a32189e4c69102e513",
+    "references/capabilities/burst-vs-poisson.md": "d335d9e3fe9b8cf0ceb66b48694af09719ec04f561fd2022e78c87ce2d84f0a3",
+    "references/capabilities/communication-burst.md": "956fa04356a59943aa0db3e5868f186b6e5ea04e0ee4eda55078a62a1b2f5961",
+    "references/capabilities/habit-predictability.md": "ea81f644de9760c41b291f26c96e3137f3c5dcb7217b774cb7f67e8df4eef184",
+    "references/capabilities/levy-search.md": "7c5fd0939236697f8123806b83a29f41272e4a6ec86feb9fa151ee6b9b16182d",
+    "references/capabilities/mobility-anchors.md": "194f54cf2434f942df36b4f1c4d9ab1bc53d57560a8505934dcab4e543cc5e78",
+    "references/capabilities/prediction-double-edge.md": "65991091523c45b81f2e3ef146d9ddc836a590f27d6a9b28cb562df01a6057ed",
+    "references/capabilities/priority-burst.md": "fd7ad1bdd8afc9a65f7a537e845591ffe299df511450b7878e0a03cc454ba03a",
+    "references/capability-index.md": "edc993a766ba920a00b89496a53b28b9fb5e8de43cc775150f746761181f56d9",
+    "references/cheatsheet.md": "35f80b993cedd0df79696d91d16c16d002286cb03a685ea05a0b4446e25e8bde",
+    "references/glossary.md": "9150f9f2938a92834d9afd9a75af2c4dc86f666ba720c15b57dca3bdeb6d4768",
+    "references/overview.md": "695acc5ad7c7209b2a41554a2ecd1ac6603e7f1a336bc5c0872ad83234347f83"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.bursts",
+  "bundle_sha256": "7d98a2422dbf63fb6f1bda405c490061bddf8acecaec49dd52c8d0887f7f63ad",
+  "variant": "single",
+  "run_id": "run-20261211-153441-1fb48e",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 8,
+    "promoted_count": 0,
+    "capability_count": 8,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 0 个晋级 Skill，共 1 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  }
+}
